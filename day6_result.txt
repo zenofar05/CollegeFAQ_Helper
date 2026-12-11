@@ -1,0 +1,30 @@
+cat > day6_result.txt <<'EOF'
+DAY 6 - MACHINE LEARNING AND DEEP LEARNING
+
+Task 1: Supervised Learning
+Program: ml_fruit.py
+Output Score: 2 out of 3
+Result: Fruit classification completed successfully.
+
+Task 2: Unsupervised Learning
+Program: ml_groups.py
+Output: Two groups created successfully.
+Final Centres: 2.0 and 10.5
+Result: Student grouping completed successfully.
+
+Task 3: Deep Learning
+Tool: Google Teachable Machine
+Class 1: Pen
+Class 2: Book
+Model Training: Completed
+Image Prediction: Completed
+Testing: 10 new pictures
+Score: To be updated with actual test result.
+
+Task 4: Git
+Git Add: Pending
+Git Commit: Pending
+Git Push: Pending
+
+DAY 6 PRACTICE COMPLETED
+EOF
