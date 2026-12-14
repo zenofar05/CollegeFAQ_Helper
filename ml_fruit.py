@@ -8,11 +8,9 @@ train = [
     ((120, 3.8), "banana"),
     ((105, 4.2), "banana")
 ]
-
 def predict(item):
     nearest = min(train, key=lambda example: math.dist(example[0], item))
     return nearest[1]
-
 test = [
     ((160, 7.2), "apple"),
     ((115, 3.9), "banana"),
